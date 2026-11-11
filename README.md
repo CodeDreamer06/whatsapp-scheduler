@@ -54,6 +54,9 @@ scoop install whatschedule
 
 ### Cargo — any platform with Rust
 
+`cargo install` builds from source, so it needs `protoc` on your `PATH`
+(`brew install protobuf`):
+
 ```bash
 cargo install whatschedule
 ```
