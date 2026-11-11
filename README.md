@@ -33,16 +33,56 @@ Whatschedule is a terminal-first scheduler for WhatsApp Web. It lets you pick sa
 
 ## Install
 
+### Homebrew — macOS and Linux
+
 ```bash
-brew install protobuf
+brew install Abhinav-Prabhakar/tap/whatschedule
+```
+
+### Windows
+
+```powershell
+winget install AbhinavPrabhakar.Whatschedule
+```
+
+Or with Scoop:
+
+```powershell
+scoop bucket add abhinav https://github.com/Abhinav-Prabhakar/ScoopBucket
+scoop install whatschedule
+```
+
+### Cargo — any platform with Rust
+
+```bash
+cargo install whatschedule
+```
+
+### Installer script
+
+macOS and Linux:
+
+```bash
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/Abhinav-Prabhakar/Whatschedule/releases/latest/download/whatschedule-installer.sh | sh
+```
+
+Windows PowerShell:
+
+```powershell
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/Abhinav-Prabhakar/Whatschedule/releases/latest/download/whatschedule-installer.ps1 | iex"
+```
+
+### From source
+
+Building requires `protoc` (`brew install protobuf`):
+
+```bash
+git clone https://github.com/Abhinav-Prabhakar/Whatschedule.git
+cd Whatschedule
 cargo build --release
 ```
 
-The binary will be at:
-
-```bash
-./target/release/whatschedule
-```
+The binary will be at `./target/release/whatschedule`.
 
 ## First Login
 
